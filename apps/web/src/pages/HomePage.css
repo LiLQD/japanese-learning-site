@@ -15,7 +15,7 @@
   grid-template-columns: 1fr 1fr;
   gap: 48px;
   align-items: center;
-  margin-bottom: 80px;
+  margin-bottom: 56px;
 }
 
 .hero-title {
@@ -33,52 +33,12 @@
   max-width: 480px;
 }
 
-/* Hero Card */
-.hero-card {
-  background: var(--color-surface);
-  padding: 40px;
+.home-hero-image {
+  display: block;
+  width: 100%;
+  height: auto;
   border-radius: var(--radius-card);
   box-shadow: var(--shadow-card);
-  position: relative;
-}
-
-.card-header {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  font-size: 14px;
-  color: var(--color-muted);
-  margin-bottom: 24px;
-}
-
-.jlpt-badge {
-  padding: 4px 12px;
-  border-radius: var(--radius-pill);
-  font-weight: 600;
-  font-size: 12px;
-}
-
-.jlpt-n5 {
-  background: var(--color-accent);
-  color: white;
-}
-
-.card-word {
-  font-size: 56px;
-  font-family: var(--font-sans);
-  color: var(--color-ink);
-  margin: 0 0 8px 0;
-}
-
-.card-reading {
-  font-size: 20px;
-  color: var(--color-muted);
-  margin-bottom: 16px;
-}
-
-.card-meaning {
-  font-size: 18px;
-  color: var(--color-ink);
 }
 
 .home-phrase {

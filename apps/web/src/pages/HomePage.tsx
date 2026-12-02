@@ -1,3 +1,4 @@
+import hiraganaStudy from "../assets/hiragana-study.webp";
 import Navbar from "../components/Navbar";
 import "./HomePage.css";
 
@@ -22,15 +23,14 @@ export default function HomePage() {
             </p>
           </div>
 
-          <div className="hero-card">
-            <div className="card-header">
-              <span>Từ ví dụ</span>
-              <span className="jlpt-badge jlpt-n5">N5</span>
-            </div>
-            <h2 className="card-word">勉強</h2>
-            <p className="card-reading">べんきょう</p>
-            <p className="card-meaning">study; studying</p>
-          </div>
+          <img
+            className="home-hero-image"
+            src={hiraganaStudy}
+            width={550}
+            height={312}
+            alt="Người học viết hiragana trong sổ tay"
+            fetchPriority="high"
+          />
         </section>
 
         <section className="home-phrase" aria-labelledby="home-phrase-title">
