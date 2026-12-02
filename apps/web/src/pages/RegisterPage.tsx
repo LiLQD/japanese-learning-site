@@ -117,6 +117,10 @@ function RegisterPage() {
     }
   }
 
+  function togglePasswords() {
+    setPasswordsVisible((visible) => !visible);
+  }
+
   function errorFor(id: string) {
     return fieldError?.id === id ? fieldError.message : undefined;
   }
@@ -176,7 +180,7 @@ function RegisterPage() {
           toggleLabel="cả hai mật khẩu"
           label="Mật khẩu"
           visible={passwordsVisible}
-          onToggle={() => setPasswordsVisible((visible) => !visible)}
+          onToggle={togglePasswords}
           autoComplete="new-password"
           value={password}
           onChange={(event) => setPassword(event.target.value)}
@@ -186,6 +190,9 @@ function RegisterPage() {
         />
         <PasswordField
           id="confirmPassword"
+          toggleControls="password confirmPassword"
+          toggleLabel="cả hai mật khẩu"
+          onToggle={togglePasswords}
           label="Nhập lại mật khẩu"
           visible={passwordsVisible}
           autoComplete="new-password"
