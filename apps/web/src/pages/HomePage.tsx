@@ -1,4 +1,4 @@
-import hiraganaStudy from "../assets/hiragana-study.webp";
+import homeHero from "../assets/home-hero.webp";
 import Navbar from "../components/Navbar";
 import "./HomePage.css";
 
@@ -25,10 +25,10 @@ export default function HomePage() {
 
           <img
             className="home-hero-image"
-            src={hiraganaStudy}
-            width={550}
-            height={312}
-            alt="Người học viết hiragana trong sổ tay"
+            src={homeHero}
+            width={1024}
+            height={576}
+            alt="Người học luyện viết tiếng Nhật với sổ tay và bảng chữ cái"
             fetchPriority="high"
           />
         </section>
