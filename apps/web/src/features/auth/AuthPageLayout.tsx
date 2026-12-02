@@ -18,7 +18,7 @@ export default function AuthPageLayout({
   return (
     <main className="auth-page">
       <Link to="/" className="auth-brand" aria-label="YUME, trang chủ">
-        <img src="/logo.png" alt="" width={46} height={46} />
+        <img src="/yume-logo.svg" alt="" width={46} height={46} />
         YUME
       </Link>
       <section className="auth-card" aria-labelledby="auth-title">
