@@ -7,6 +7,7 @@ function RegisterPage() {
   const [displayName, setDisplayName] = useState("");
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
+  const [passwordsVisible, setPasswordsVisible] = useState(false);
   const [confirmPassword, setConfirmPassword] = useState("");
   const [error, setError] = useState("");
   const [fieldError, setFieldError] = useState<{
@@ -105,6 +106,7 @@ function RegisterPage() {
       setEmail("");
       setPassword("");
       setConfirmPassword("");
+      setPasswordsVisible(false);
       setFieldError(null);
     } catch (err) {
       setError(
@@ -170,7 +172,11 @@ function RegisterPage() {
         </div>
         <PasswordField
           id="password"
+          toggleControls="password confirmPassword"
+          toggleLabel="cả hai mật khẩu"
           label="Mật khẩu"
+          visible={passwordsVisible}
+          onToggle={() => setPasswordsVisible((visible) => !visible)}
           autoComplete="new-password"
           value={password}
           onChange={(event) => setPassword(event.target.value)}
@@ -181,6 +187,7 @@ function RegisterPage() {
         <PasswordField
           id="confirmPassword"
           label="Nhập lại mật khẩu"
+          visible={passwordsVisible}
           autoComplete="new-password"
           value={confirmPassword}
           onChange={(event) => setConfirmPassword(event.target.value)}

@@ -9,6 +9,7 @@ function LoginPage() {
 
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
+  const [passwordsVisible, setPasswordsVisible] = useState(false);
   const [errorMessage, setErrorMessage] = useState("");
   const [isSubmitting, setIsSubmitting] = useState(false);
 
@@ -76,6 +77,8 @@ function LoginPage() {
         <PasswordField
           id="login-password"
           label="Mật khẩu"
+          visible={passwordsVisible}
+          onToggle={() => setPasswordsVisible((visible) => !visible)}
           value={password}
           onChange={(event) => setPassword(event.target.value)}
           autoComplete="current-password"
