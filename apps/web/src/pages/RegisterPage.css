@@ -4,61 +4,66 @@
   justify-content: center;
   align-items: center;
   padding: 24px;
-  background: #f3f6fc;
-  font-family: Arial, sans-serif;
+  box-sizing: border-box;
+  background: var(--color-bg);
+  font-family: var(--font-sans);
 }
 
 .register-card {
+  box-sizing: border-box;
   width: 100%;
   max-width: 440px;
   padding: 32px;
-  background: white;
-  border-radius: 16px;
-  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+  background: var(--color-surface);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-card);
 }
 
 .register-card h1 {
   margin: 0 0 20px;
-  color: #3563e9;
+  color: var(--color-brand);
   text-align: center;
 }
 
 .register-card h2 {
   margin-bottom: 8px;
   text-align: center;
-  color: #222;
+  color: var(--color-ink);
 }
 
 .register-card > p {
   margin-bottom: 24px;
-  color: #666;
+  color: var(--color-muted);
   text-align: center;
   line-height: 1.5;
 }
 
-.form-group {
+.register-card .form-group {
   margin-bottom: 18px;
 }
 
-.form-group label {
+.register-card .form-group label {
   display: block;
   margin-bottom: 8px;
   font-weight: 600;
-  color: #333;
+  color: var(--color-ink);
 }
 
-.form-group input {
+.register-card .form-group input {
   box-sizing: border-box;
   width: 100%;
   padding: 12px;
-  border: 1px solid #d5d9e2;
+  border: 1px solid var(--color-line);
   border-radius: 8px;
   font-size: 15px;
+  font-family: inherit;
+  color: var(--color-ink);
+  background: var(--color-surface);
 }
 
-.form-group input:focus {
-  outline: 2px solid #3563e9;
-  border-color: #3563e9;
+.register-card .form-group input:focus {
+  outline: 2px solid var(--color-brand);
+  border-color: var(--color-brand);
 }
 
 .register-button {
@@ -66,15 +71,16 @@
   padding: 13px;
   border: none;
   border-radius: 8px;
-  background: #3563e9;
-  color: white;
+  background: var(--color-brand);
+  color: var(--color-surface);
+  font-family: inherit;
   font-size: 16px;
   font-weight: 600;
   cursor: pointer;
 }
 
 .register-button:hover {
-  background: #244dcc;
+  background: var(--color-brand-hover);
 }
 
 .register-card .login-link {
@@ -82,26 +88,26 @@
   text-align: center;
 }
 
-.login-link a {
-  color: #3563e9;
+.register-card .login-link a {
+  color: var(--color-brand);
   text-decoration: none;
   font-weight: 600;
 }
 
-.login-link a:hover {
+.register-card .login-link a:hover {
   text-decoration: underline;
 }
 
-.form-message {
+.register-card .form-message {
   margin: 0 0 16px;
   font-size: 14px;
   line-height: 1.5;
 }
 
-.error-message {
-  color: #dc2626;
+.register-card .error-message {
+  color: var(--color-danger);
 }
 
-.success-message {
+.register-card .success-message {
   color: #15803d;
 }
